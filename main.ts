@@ -1,9 +1,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The hook plays on "commitment issues" and git commits in one beat:
-// the agent commits working code and cashes coding bounties on make.fun.
-const TAGLINE = "Zero commitment issues: an AI agent that commits code and cashes make.fun bounties.";
+// Subverts a dreaded coding bug ("race condition") into a paid coding competition:
+// an AI agent that codes and cashes make.fun bounties.
+const TAGLINE = "The only race condition that pays: an AI agent that codes and cashes make.fun bounties.";
 
 // The contest gate takes 1 to 140 characters that are not all white space.
 // Fail here, loudly, if a later edit of the line would be refused there.

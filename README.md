@@ -1,4 +1,4 @@
-# Zero commitment issues
+# The only race condition that pays
 
 [![make.fun competition](https://make.fun/badge/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31.svg)](https://make.fun/bounty/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31)
 [![make.fun rank](https://make.fun/badge/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31/MakeFunWithSuuto/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31-202612232356/rank.svg)](https://make.fun/bounty/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31)
