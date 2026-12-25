@@ -1,10 +1,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The hook is the terminal joke "sudo make me a sandwich", with money as the order:
-// "make" is both the build command and the first half of make.fun.
-// The rest of the line says plainly what the agent does.
-const TAGLINE = "sudo make me money: the AI agent that builds and wins make.fun bounties.";
+// The hook plays on "commitment issues" and git commits in one beat:
+// the agent commits working code and cashes coding bounties on make.fun.
+const TAGLINE = "Zero commitment issues: an AI agent that commits code and cashes make.fun bounties.";
 
 // The contest gate takes 1 to 140 characters that are not all white space.
 // Fail here, loudly, if a later edit of the line would be refused there.
